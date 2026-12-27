@@ -15,7 +15,7 @@ Inspect real validated hero exports (Markdown sheet + structured JSON schema) wi
 | Hero | Archetype | Faction | Markdown Sheet | JSON Blueprint |
 | --- | --- | --- | --- | --- |
 | **Aethel** — *The Star-Bound Duelist* | Universal · Melee · Mid Carry | Radiant | [`examples/aethel.md`](examples/aethel.md) | [`examples/aethel.json`](examples/aethel.json) |
-<img width="500" height="500" alt="aethel" src="https://github.com/user-attachments/assets/07be1341-35d3-4047-8503-b3352e9d5eb9" />
+<img width="1200" height="500" alt="aethel" src="https://github.com/user-attachments/assets/07be1341-35d3-4047-8503-b3352e9d5eb9" />
 
 | Hero | Archetype | Faction | Markdown Sheet | JSON Blueprint |
 | --- | --- | --- | --- | --- |
