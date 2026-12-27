@@ -20,12 +20,12 @@ Inspect real validated hero exports (Markdown sheet + structured JSON schema) wi
 | Hero | Archetype | Faction | Markdown Sheet | JSON Blueprint |
 | --- | --- | --- | --- | --- |
 | **Magma Vane** — *The Molten Bulwark* | Strength · Melee · Offlane Vanguard | Dire | [`examples/magma-vane.md`](examples/magma-vane.md) | [`examples/magma-vane.json`](examples/magma-vane.json) |
-<img width="500" height="500" alt="magmaver" src="https://github.com/user-attachments/assets/e2cb2808-3578-4e33-9a3e-5184238152df" />
+<img width="1200" height="500" alt="magmaver" src="https://github.com/user-attachments/assets/e2cb2808-3578-4e33-9a3e-5184238152df" />
 
 | Hero | Archetype | Faction | Markdown Sheet | JSON Blueprint |
 | --- | --- | --- | --- | --- |
 | **Prismata** — *The Refractionist* | Intelligence · Ranged · Tactical Support | Radiant | [`examples/prismata.md`](examples/prismata.md) | [`examples/prismata.json`](examples/prismata.json) |
-<img width="500" height="500" alt="prismata" src="https://github.com/user-attachments/assets/d0b95883-c428-4745-b7f1-f9020094be63" />
+<img width="1200" height="500" alt="prismata" src="https://github.com/user-attachments/assets/d0b95883-c428-4745-b7f1-f9020094be63" />
 
 ## Features
 
