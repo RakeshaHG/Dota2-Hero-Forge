@@ -209,10 +209,6 @@ Generates and validates a complete Patch 7.41+ Dota 2 hero blueprint.
 
 ---
 
-## License
-
-This project is open source under the terms of the repository `LICENSE` file (MIT). Fan-made hero design tool inspired by Dota 2; not affiliated with or endorsed by Valve Corporation.
-
 ## Disclaimer
 
 Fan-made hero design tool inspired by Dota 2; not affiliated with or endorsed by Valve Corporation. Dota 2 trademarks and IP belong to their respective owners. Portrait and spell WebP assets in `src/assets/images/` were bundled by the build tool with unverified upstream provenance—verify asset licensing before any commercial reuse.
