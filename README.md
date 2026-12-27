@@ -4,12 +4,12 @@ A full-stack custom **Dota 2 (Patch 7.41+)** hero design studio that transforms 
 
 ---
 ## Preview
+<img width="2557" height="1437" alt="ranged support" src="https://github.com/user-attachments/assets/fff86d3c-6b5b-4c49-977d-b6d9b6cb9f03" />
+<img width="2557" height="1437" alt="strength" src="https://github.com/user-attachments/assets/3694a12c-147a-4e2d-a1d6-7748382d7067" />
+<img width="2557" height="1437" alt="Universal" src="https://github.com/user-attachments/assets/4135b248-630a-48cd-b7ea-e6a62c3862ba" />
 
-![Dota2-Hero-Forge Hero Stage and live Level 1–30 stat scrubber](docs/screenshots/hero-stage.png)
-*Hero Stage with faction-matched atmosphere, painted Q/W/E/R ability strip, and live Level 1–30 stat scaling.*
 
-![Searchable 200-portrait Art Lightbox](docs/screenshots/art-lightbox.png)
-*Built-in Art Lightbox to search, swap, and download from 200 hero portraits and 200 spell icons.*
+
 ## Features
 
 ### Hero Blueprint Generation (Patch 7.41+)
