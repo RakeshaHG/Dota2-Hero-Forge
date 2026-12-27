@@ -1,0 +1,125 @@
+{
+  "name": "Aethel",
+  "title": "The Star-Bound Duelist",
+  "primaryAttribute": "Universal",
+  "attackType": "Melee",
+  "faction": "Radiant",
+  "complexity": 3,
+  "roles": [
+    "Carry",
+    "Nuker",
+    "Escape",
+    "Initiator"
+  ],
+  "baseStats": {
+    "str": "21 + 2.3",
+    "agi": "24 + 2.8",
+    "int": "22 + 2.4",
+    "moveSpeed": 315,
+    "armor": 4,
+    "attackRange": 175
+  },
+  "innate": {
+    "name": "Astral Momentum",
+    "summary": "Grants bonus movement speed and attack speed equal to 1.5% of Aethel's current mana pool percentage. Disabled by Break."
+  },
+  "talents": [
+    {
+      "level": 10,
+      "left": "+200 Health",
+      "right": "+1.5 Mana Regen"
+    },
+    {
+      "level": 15,
+      "left": "+125 Astral Slash Range",
+      "right": "+15% Spell Lifesteal"
+    },
+    {
+      "level": 20,
+      "left": "-3s Horizon Strike Cooldown",
+      "right": "+0.5s Horizon Strike Stun Duration"
+    },
+    {
+      "level": 25,
+      "left": "Resonant Tether targets 2 enemy heroes",
+      "right": "-50% Star-Drift Cooldown"
+    }
+  ],
+  "abilities": [
+    {
+      "slot": "Q",
+      "name": "Astral Slash",
+      "type": "Active",
+      "cooldown": "12/10/8/6s",
+      "manaCost": "80/85/90/95",
+      "summary": "Unit Target. Dashes through a targeted enemy unit with a 0.2s cast point, dealing 90/140/190/240 Physical damage and leaving an astral anchor at the starting location. Applies a Basic Dispel to Aethel. Does not pierce Debuff Immunity.",
+      "iconArt": {
+        "motif": "blink_dash",
+        "backdrop": "diagonal_surge",
+        "primaryColor": "#E0483B",
+        "accentColor": "#FCA5A5"
+      }
+    },
+    {
+      "slot": "W",
+      "name": "Resonant Tether",
+      "type": "Active",
+      "cooldown": "15/13/11/9s",
+      "manaCost": "90/100/110/120",
+      "summary": "Unit Target. Connects an astral cord between Aethel and an enemy hero up to 700 range away for 4 seconds. While tethered, enemy movement beyond 500 range of Aethel triggers a pulling force, dealing 60/100/140/180 Magical damage per second and slowing movement by 20/25/30/35%. Dispellable with Strong Dispel. Does not pierce Debuff Immunity.",
+      "iconArt": {
+        "motif": "tether_link",
+        "backdrop": "arcane_grid",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#BAE6FD"
+      }
+    },
+    {
+      "slot": "E",
+      "name": "Horizon Strike",
+      "type": "Active",
+      "cooldown": "14/12/10/8s",
+      "manaCost": "75/85/95/105",
+      "summary": "No Target. Empowers Aethel's next attack within 5 seconds to cleave in a 300 radius, dealing 70/120/170/220 bonus Magical damage and stunning the primary target for 0.8/1.0/1.2/1.4s. Cast point 0.1s. Pierces Debuff Immunity for the stun.",
+      "iconArt": {
+        "motif": "slash_cleave",
+        "backdrop": "vortex_swirl",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#BAE6FD"
+      }
+    },
+    {
+      "slot": "R",
+      "name": "Star-Drift",
+      "type": "Active",
+      "cooldown": "70/55/40s",
+      "manaCost": "150/175/200",
+      "summary": "Point Target. Instantly swaps Aethel's position with any active Astral Slash anchor or tethered point within 1200 range, dealing 200/300/400 Pure damage to all enemies along the path. Cast point 0.1s. Dispellable with Basic Dispel. Does not pierce Debuff Immunity.",
+      "iconArt": {
+        "motif": "tether_link",
+        "backdrop": "celestial_halo",
+        "primaryColor": "#F59E0B",
+        "accentColor": "#FEF08A"
+      }
+    }
+  ],
+  "aghanims": {
+    "shard": "Reduces Star-Drift cooldown by 10s and allows Astral Slash to leave an anchor on allied heroes, swapping places grants them a 200 damage shield.",
+    "scepter": "Resonant Tether now drains 3% of the target's max mana per second, converting it into a mana reward for Aethel and increasing tether duration by 2s."
+  },
+  "lore": "Forged in the collapsing crucible of a dead star, Aethel moves between the folds of physical reality and astral resonance. Armed with a blade of condensed starlight, he treats every battlefield as a geometric duel where distance is merely a suggestion.",
+  "voiceLines": [
+    "Your trajectory has already been calculated.",
+    "Space bows to the swift!",
+    "Bound by stars, unmade by steel."
+  ],
+  "visuals": {
+    "silhouette": "duelist",
+    "headgear": "halo",
+    "weapon": "greatsword",
+    "aura": "radiant_flare",
+    "primaryColor": "#6366F1",
+    "secondaryColor": "#38BDF8",
+    "artCaption": "A glowing celestial warrior clad in polished indigo starlight armor, wielding a radiant cosmic rapier."
+  }
+}
