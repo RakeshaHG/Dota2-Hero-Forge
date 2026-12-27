@@ -1,0 +1,6 @@
+{
+  "name": "Dota2-Hero-Forge",
+  "description": "Generate balanced custom Patch 7.41+ Dota 2 hero blueprints with structured stats, innate abilities, Talent Trees, Q/W/E/R kits, Aghanim's upgrades, lore, and voice lines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
