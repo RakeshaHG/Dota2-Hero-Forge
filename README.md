@@ -3,7 +3,13 @@
 A full-stack custom **Dota 2 (Patch 7.41+)** hero design studio that transforms short hero concepts into tournament-viable hero blueprints—complete with structured abilities, Patch 7.41+ Innates, Aghanim's Scepter & Shard upgrades, interactive Lv 10–25 Talent Trees, live Level 1–30 stat simulation, faction-matched dark atmosphere, and a curated **400-piece painterly WebP artwork library (200 hero portraits + 200 spell icons)**.
 
 ---
+## Preview
 
+![Dota2-Hero-Forge Hero Stage and live Level 1–30 stat scrubber](docs/screenshots/hero-stage.png)
+*Hero Stage with faction-matched atmosphere, painted Q/W/E/R ability strip, and live Level 1–30 stat scaling.*
+
+![Searchable 200-portrait Art Lightbox](docs/screenshots/art-lightbox.png)
+*Built-in Art Lightbox to search, swap, and download from 200 hero portraits and 200 spell icons.*
 ## Features
 
 ### Hero Blueprint Generation (Patch 7.41+)
