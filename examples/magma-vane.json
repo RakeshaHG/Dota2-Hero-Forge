@@ -1,0 +1,124 @@
+{
+  "name": "Magma Vane",
+  "title": "The Molten Bulwark",
+  "primaryAttribute": "Strength",
+  "attackType": "Melee",
+  "faction": "Dire",
+  "complexity": 2,
+  "roles": [
+    "Initiator",
+    "Durable",
+    "Disabler"
+  ],
+  "baseStats": {
+    "str": "26 + 3.4",
+    "agi": "14 + 1.6",
+    "int": "18 + 2.0",
+    "moveSpeed": 305,
+    "armor": 5,
+    "attackRange": 150
+  },
+  "innate": {
+    "name": "Basalt Core",
+    "summary": "Magma Vane gains bonus armor and status resistance that scale with his hero level. Disabled by Break."
+  },
+  "talents": [
+    {
+      "level": 10,
+      "left": "+200 Health",
+      "right": "+1.5 Mana Regen"
+    },
+    {
+      "level": 15,
+      "left": "-3s Magma Eruption Cooldown",
+      "right": "+125 Magma Eruption Radius"
+    },
+    {
+      "level": 20,
+      "left": "+1.5s Obsidian Casing Stun Duration",
+      "right": "+15% Basalt Core Status Resistance"
+    },
+    {
+      "level": 25,
+      "left": "-50% Volcanic Breach Self-Slow",
+      "right": "Magma Eruption leaves permanent scorching terrain"
+    }
+  ],
+  "abilities": [
+    {
+      "slot": "Q",
+      "name": "Volcanic Breach",
+      "type": "Active",
+      "cooldown": "14/13/12/11s",
+      "manaCost": "95/105/115/125",
+      "summary": "Point Target. Magma Vane charges forward, carving a trench of molten basalt in a straight line for 600 distance. Enemies caught in the path take 90/160/230/300 Magical damage, are slowed by 30% for 3s, and are knocked to the sides. Dispellable with Basic Dispel. Does not pierce Debuff Immunity.",
+      "iconArt": {
+        "motif": "ember_slam",
+        "backdrop": "fractured_stone",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#BAE6FD"
+      }
+    },
+    {
+      "slot": "W",
+      "name": "Magma Eruption",
+      "type": "Active",
+      "cooldown": "12s",
+      "manaCost": "100/110/120/130",
+      "summary": "Area Target. After a 0.6s delay, causes the ground beneath a target 300 radius area to erupt, dealing 100/175/250/325 Magical damage and launching enemies 250 units into the air, stunning them for 1.2/1.4/1.6/1.8s upon landing. Dispellable with Basic Dispel. Does not pierce Debuff Immunity.",
+      "iconArt": {
+        "motif": "pulse_ring",
+        "backdrop": "arcane_grid",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#BAE6FD"
+      }
+    },
+    {
+      "slot": "E",
+      "name": "Obsidian Casing",
+      "type": "Active",
+      "cooldown": "18/16/14/12s",
+      "manaCost": "90",
+      "summary": "No Target. Magma Vane hardens his basalt armor instantly, gaining 100% damage block against the next 2/3/4/5 physical attacks or releasing a counter-initiation heat pulse when attacked that deals 60/90/120/150 Magical damage in a 350 radius. Lasts 6s. Dispellable with Strong Dispel. Does not pierce Debuff Immunity.",
+      "iconArt": {
+        "motif": "shield_ward",
+        "backdrop": "fractured_stone",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#BAE6FD"
+      }
+    },
+    {
+      "slot": "R",
+      "name": "Caldera Prison",
+      "type": "Active",
+      "cooldown": "100/85/70s",
+      "manaCost": "150/200/250",
+      "summary": "Point Target. Magma Vane slams the earth, raising an impassable circular ring of jagged basalt columns with a 400 radius around the target area for 3.5/4/4.5s. Enemies inside the ring take 50/75/100 Magical damage per second and have their vision reduced. Allies can pass through freely. Undispellable by basic means; forces pathing interruption. Pierces Debuff Immunity.",
+      "iconArt": {
+        "motif": "eye_vision",
+        "backdrop": "fractured_stone",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#BAE6FD"
+      }
+    }
+  ],
+  "aghanims": {
+    "shard": "Obsidian Casing now spawns a mini Magma Eruption pulse at Magma Vane's current location whenever a damage block instance triggers.",
+    "scepter": "Grants Magma Vane a new sub-ability, Vent, allowing him to immediately teleport to any active Volcanic Breach trench, shattering it to deal instant Magma Eruption damage."
+  },
+  "lore": "Carved from the deepest fissures of the Bleeding Mountains, Magma Vane is a living monument to the volcanic fury of the Dire. Originally sculpted as a gatekeeper for ancient subterranean vaults, his basalt chassis grew sentient as centuries of tectonic rage infused his core. Now he marches to the surface to seal choke points and bury radiant interlopers beneath rivers of cooling magma.",
+  "voiceLines": [
+    "From the deep crust, unyielding.",
+    "Your path is blocked by molten stone!",
+    "Let them break upon the basalt."
+  ],
+  "visuals": {
+    "silhouette": "colossus",
+    "headgear": "horned_helm",
+    "weapon": "molten_gauntlets",
+    "aura": "molten_embers",
+    "primaryColor": "#D94E28",
+    "secondaryColor": "#F59E0B",
+    "artCaption": "A colossal warrior forged from obsidian plates and glowing molten basalt, wielding a jagged volcanic pillar as a club."
+  }
+}

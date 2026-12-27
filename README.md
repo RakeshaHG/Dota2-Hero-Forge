@@ -8,6 +8,16 @@ A full-stack custom **Dota 2 (Patch 7.41+)** hero design studio that transforms 
 
 <img width="2557" height="1437" alt="ranged support" src="https://github.com/user-attachments/assets/6a0b701a-84e2-4aba-9519-01d617a49647" />
 
+## Example Outputs
+
+Inspect real validated hero exports (Markdown sheet + structured JSON schema) without running the app locally:
+
+| Hero | Archetype | Faction | Markdown Sheet | JSON Blueprint |
+| --- | --- | --- | --- | --- |
+| **Aethel** — *The Star-Bound Duelist* | Universal · Melee · Mid Carry | Radiant | [`examples/aethel.md`](examples/aethel.md) | [`examples/aethel.json`](examples/aethel.json) |
+| **Magma Vane** — *The Molten Bulwark* | Strength · Melee · Offlane Vanguard | Dire | [`examples/magma-vane.md`](examples/magma-vane.md) | [`examples/magma-vane.json`](examples/magma-vane.json) |
+| **Prismata** — *The Refractionist* | Intelligence · Ranged · Tactical Support | Radiant | [`examples/prismata.md`](examples/prismata.md) | [`examples/prismata.json`](examples/prismata.json) |
+
 ## Features
 
 ### Hero Blueprint Generation (Patch 7.41+)
@@ -53,6 +63,7 @@ A full-stack custom **Dota 2 (Patch 7.41+)** hero design studio that transforms 
 ├── index.html                     # HTML entry point & typography imports
 ├── package.json                   # Scripts & dependencies
 ├── .env.example                   # Required environment variables template
+├── examples/                      # Exported sample hero blueprints (Markdown + JSON)
 └── src/
     ├── main.tsx                   # React root mount
     ├── index.css                  # Tailwind CSS v4 styles & dark studio tokens
@@ -85,7 +96,7 @@ A full-stack custom **Dota 2 (Patch 7.41+)** hero design studio that transforms 
 
 ### 1. Clone & Install
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/RakeshaHG/Dota2-Hero-Forge.git
 cd Dota2-Hero-Forge
 npm install
 ```

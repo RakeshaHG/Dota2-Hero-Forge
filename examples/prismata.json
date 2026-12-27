@@ -1,0 +1,125 @@
+{
+  "name": "Prismata",
+  "title": "The Refractionist",
+  "primaryAttribute": "Intelligence",
+  "attackType": "Ranged",
+  "faction": "Radiant",
+  "complexity": 3,
+  "roles": [
+    "Support",
+    "Disabler",
+    "Nuker",
+    "Escape"
+  ],
+  "baseStats": {
+    "str": "18 + 2.1",
+    "agi": "15 + 1.8",
+    "int": "25 + 3.4",
+    "moveSpeed": 305,
+    "armor": 1.5,
+    "attackRange": 600
+  },
+  "innate": {
+    "name": "Optical Shroud",
+    "summary": "Prismata bends ambient light around herself, causing all incoming ranged attacks and targeted projectiles to travel 20% slower. Constant passive effect. Disabled by Break."
+  },
+  "talents": [
+    {
+      "level": 10,
+      "left": "+200 Health",
+      "right": "+1.5 Mana Regen"
+    },
+    {
+      "level": 15,
+      "left": "+120 Prism Blast Damage",
+      "right": "-3s Refraction Field Cooldown"
+    },
+    {
+      "level": 20,
+      "left": "+0.8s Temporal Anchor Delay",
+      "right": "+350 Cast Range"
+    },
+    {
+      "level": 25,
+      "left": "Prism Blast silences targets for 2s",
+      "right": "Temporal Anchor removes all negative debuffs upon snapback"
+    }
+  ],
+  "abilities": [
+    {
+      "slot": "Q",
+      "name": "Prism Blast",
+      "type": "Active",
+      "cooldown": "11/10/9/8s",
+      "manaCost": "90/100/110/120",
+      "summary": "Area Target. Cast Point: 0.3s. Fires a concentrated beam of light in a line, dealing 80/140/200/260 Magical damage and slowing enemy movement and attack speed by 25/30/35/40% for 3s. Dispellable with Basic Dispel. Does not pierce Debuff Immunity.",
+      "iconArt": {
+        "motif": "pulse_ring",
+        "backdrop": "diagonal_surge",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#BAE6FD"
+      }
+    },
+    {
+      "slot": "W",
+      "name": "Refraction Field",
+      "type": "Active",
+      "cooldown": "18/16/14/12s",
+      "manaCost": "100/110/120/130",
+      "summary": "Area Target. Cast Point: 0.2s. Creates a 400-radius prism zone at a target location for 5s. Enemy projectiles entering the field are redirected along random alternative vectors, missing their targets, while allied projectiles passing through have their speed increased by 100%. Undispellable zone. Does not pierce Debuff Immunity.",
+      "iconArt": {
+        "motif": "arrow_volley",
+        "backdrop": "arcane_grid",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#818CF8"
+      }
+    },
+    {
+      "slot": "E",
+      "name": "Temporal Anchor",
+      "type": "Active",
+      "cooldown": "24/20/16/12s",
+      "manaCost": "110/120/130/140",
+      "summary": "Unit Target. Cast Point: 0.2s. Marks an allied hero, anchoring their current HP, Mana, and position in time after a 2.5/3/3.5/4s delay. After the delay, the target is snapped back to the saved position and state, undoing any damage or mana loss suffered during the window. Dispellable with Strong Dispel. Pierces Debuff Immunity.",
+      "iconArt": {
+        "motif": "shield_ward",
+        "backdrop": "vortex_swirl",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#818CF8"
+      }
+    },
+    {
+      "slot": "R",
+      "name": "Spectrum Collapse",
+      "type": "Active",
+      "cooldown": "100/85/70s",
+      "manaCost": "175/225/275",
+      "summary": "No Target. Cast Point: 0.4s. Shatters all active prisms on the map, pulling all enemies caught in Refraction Fields toward their respective centers over 1s and dealing 200/300/400 Magical damage, followed by a 1.5/2/2.5s root. Dispellable with Basic Dispel. Does not pierce Debuff Immunity.",
+      "iconArt": {
+        "motif": "chain_snare",
+        "backdrop": "celestial_halo",
+        "primaryColor": "#38BDF8",
+        "accentColor": "#BAE6FD"
+      }
+    }
+  ],
+  "aghanims": {
+    "shard": "Refraction Field now grants True Sight within its radius and applies a 30% magic resistance reduction debuff to enemies whose projectiles are misdirected.",
+    "scepter": "Grants a new sub-ability, Split Spectrum, allowing Prismata to place a secondary movable Prism anchor that mirrors her basic abilities."
+  },
+  "lore": "To look upon Prismata is to witness the illusion of certainty fractured into a thousand silent truths. Born from the crystalline observatories of the Shattered Peaks, she learned early that light is never direct and time is never absolute. Now walking the battlefield as a sentinel of tactical manipulation, she ensures that what strikes her allies was never meant to find them, and what escapes her enemies is brought back into focus.",
+  "voiceLines": [
+    "Your path was clear; I have corrected the geometry.",
+    "Time is merely light caught in an echo.",
+    "Anatomy is destiny, but optics are negotiable."
+  ],
+  "visuals": {
+    "silhouette": "arcanist",
+    "headgear": "crown",
+    "weapon": "arcane_staff",
+    "aura": "radiant_flare",
+    "primaryColor": "#22D3EE",
+    "secondaryColor": "#C084FC",
+    "artCaption": "A slender ascetic draped in crystalline refracting garments, wielding a faceted glass prism staff that bends incoming light."
+  }
+}
