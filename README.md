@@ -5,7 +5,9 @@ A full-stack custom **Dota 2 (Patch 7.41+)** hero design studio that transforms 
 ---
 ## Preview
 <img width="300" height="300" alt="ranged support" src="https://github.com/user-attachments/assets/fff86d3c-6b5b-4c49-977d-b6d9b6cb9f03" />
+
 <img width="300" height="300" alt="strength" src="https://github.com/user-attachments/assets/3694a12c-147a-4e2d-a1d6-7748382d7067" />
+
 <img width="300" height="300" alt="Universal" src="https://github.com/user-attachments/assets/4135b248-630a-48cd-b7ea-e6a62c3862ba" />
 
 
