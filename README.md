@@ -4,9 +4,10 @@ A full-stack custom **Dota 2 (Patch 7.41+)** hero design studio that transforms 
 
 ---
 ## Preview
-<img width="2557" height="1437" alt="strength" src="https://github.com/user-attachments/assets/f9b50353-ef0c-4d88-9d5d-edcc97538b5a" />
+<img width="1724" height="1274" alt="ranged support" src="https://github.com/user-attachments/assets/c209d31b-5ae5-45dd-a6c6-bff040eee1eb" />
 
-<img width="2557" height="1437" alt="ranged support" src="https://github.com/user-attachments/assets/6a0b701a-84e2-4aba-9519-01d617a49647" />
+<img width="1722" height="1273" alt="strength" src="https://github.com/user-attachments/assets/ebfc13de-f65d-4dce-a687-fa267c75ac26" />
+
 
 ## Example Outputs
 
@@ -15,17 +16,20 @@ Inspect real validated hero exports (Markdown sheet + structured JSON schema) wi
 | Hero | Archetype | Faction | Markdown Sheet | JSON Blueprint |
 | --- | --- | --- | --- | --- |
 | **Aethel** — *The Star-Bound Duelist* | Universal · Melee · Mid Carry | Radiant | [`examples/aethel.md`](examples/aethel.md) | [`examples/aethel.json`](examples/aethel.json) |
-<img width="1200" height="500" alt="aethel" src="https://github.com/user-attachments/assets/07be1341-35d3-4047-8503-b3352e9d5eb9" />
+<img width="1730" height="1278" alt="aethel" src="https://github.com/user-attachments/assets/44520ca1-afe1-4caa-a9b4-b896a48c655e" />
+
 
 | Hero | Archetype | Faction | Markdown Sheet | JSON Blueprint |
 | --- | --- | --- | --- | --- |
 | **Magma Vane** — *The Molten Bulwark* | Strength · Melee · Offlane Vanguard | Dire | [`examples/magma-vane.md`](examples/magma-vane.md) | [`examples/magma-vane.json`](examples/magma-vane.json) |
-<img width="1200" height="500" alt="magmaver" src="https://github.com/user-attachments/assets/e2cb2808-3578-4e33-9a3e-5184238152df" />
+<img width="1731" height="1274" alt="magmaver" src="https://github.com/user-attachments/assets/08bfa159-f4cb-48a3-bd16-b6b6f6111376" />
+
 
 | Hero | Archetype | Faction | Markdown Sheet | JSON Blueprint |
 | --- | --- | --- | --- | --- |
 | **Prismata** — *The Refractionist* | Intelligence · Ranged · Tactical Support | Radiant | [`examples/prismata.md`](examples/prismata.md) | [`examples/prismata.json`](examples/prismata.json) |
-<img width="1200" height="500" alt="prismata" src="https://github.com/user-attachments/assets/d0b95883-c428-4745-b7f1-f9020094be63" />
+<img width="1738" height="1269" alt="prismata" src="https://github.com/user-attachments/assets/60185929-e2f2-443e-8d84-130c72b4826b" />
+
 
 ## Features
 
