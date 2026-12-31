@@ -29,6 +29,42 @@ const LEGACY_STORAGE_KEY = 'dota2-hero-forge:state:v2';
 const ROSTER_STORAGE_KEY = 'dota2-hero-forge:roster:v3';
 const MAX_SAVED_HEROES = 24;
 
+interface ExampleLoaderSpec {
+  id: string;
+  concept: string;
+  avoidNotes: string;
+  portraitOverride: HeroPortraitId;
+  load: () => Promise<{ default: unknown }>;
+}
+
+const EXAMPLE_LOADERS: Record<string, ExampleLoaderSpec> = {
+  aethel: {
+    id: 'example-aethel',
+    concept: 'Universal tempo mid duelist with astral tether mechanics',
+    avoidNotes: 'Avoid Io tether healing, Windranger shackles, or generic shadow assassins.',
+    portraitOverride: 'void_reaver',
+    load: () => import('../examples/aethel.json'),
+  },
+  'magma-vane': {
+    id: 'example-magma-vane',
+    concept:
+      'Dire Strength offlane vanguard who reshapes choke points with molten basalt armor and counter-initiation pulses',
+    avoidNotes:
+      'Avoid Earthshaker Fissure clones, Axe Berserker Call copies, or plain passive damage aura tanks.',
+    portraitOverride: 'strength_colossus',
+    load: () => import('../examples/magma-vane.json'),
+  },
+  prismata: {
+    id: 'example-prismata',
+    concept:
+      'Ranged Intelligence position 4/5 tactical support who manipulates vision corridors, projectile speed, and delayed ally saves',
+    avoidNotes:
+      'Avoid Dazzle Shallow Grave, Oracle False Promise, or simple point-click heal bots.',
+    portraitOverride: 'intelligence_mystic',
+    load: () => import('../examples/prismata.json'),
+  },
+};
+
 interface PersistedRosterState {
   roster: SavedHeroEntry[];
   activeId: string | null;
@@ -189,6 +225,43 @@ export default function App() {
     const timer = window.setTimeout(() => setCopiedMarkdown(false), 2200);
     return () => window.clearTimeout(timer);
   }, [copiedMarkdown]);
+
+  // Optional ?example=aethel|magma-vane|prismata loader to inspect exported example blueprints live
+  useEffect(() => {
+    const slug = new URLSearchParams(window.location.search).get('example')?.trim().toLowerCase();
+    if (!slug || !Object.prototype.hasOwnProperty.call(EXAMPLE_LOADERS, slug)) return;
+    const spec = EXAMPLE_LOADERS[slug];
+    let cancelled = false;
+
+    void spec.load().then((mod) => {
+      if (cancelled) return;
+      const validated = validateHeroBlueprint(mod.default);
+      if (!validated.valid || !validated.hero) return;
+
+      const exampleEntry: SavedHeroEntry = {
+        id: spec.id,
+        savedAt: Date.now(),
+        hero: validated.hero,
+        concept: spec.concept,
+        avoidNotes: spec.avoidNotes,
+        portraitOverride: spec.portraitOverride,
+        selectedTalents: {},
+      };
+
+      setRoster((prev) =>
+        [exampleEntry, ...prev.filter((e) => e.id !== exampleEntry.id)].slice(0, MAX_SAVED_HEROES)
+      );
+      setActiveId(exampleEntry.id);
+      setConcept(exampleEntry.concept);
+      setAvoidNotes(exampleEntry.avoidNotes);
+      setActiveTab('abilities');
+      setForgeSequence((seq) => seq + 1);
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const updateActiveEntry = useCallback(
     (updater: (entry: SavedHeroEntry) => SavedHeroEntry) => {

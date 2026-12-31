@@ -8,6 +8,9 @@ A full-stack custom **Dota 2 (Patch 7.41+)** hero design studio that transforms 
 
 ## Preview
 
+![Dota2-Hero-Forge interactive demo](assets/demo.gif)
+*Local build capture: prompting `"Astral Duelist"`, scrubbing live Level 1–30 stats, swapping WebP portrait and spell artwork in the Art Lightbox, and exporting a 512×512 PNG.*
+
 | Ranged Support | Strength Archetype |
 | :---: | :---: |
 | <img src="https://github.com/user-attachments/assets/c209d31b-5ae5-45dd-a6c6-bff040eee1eb" alt="Ranged support preview" width="420" /> | <img src="https://github.com/user-attachments/assets/ebfc13de-f65d-4dce-a687-fa267c75ac26" alt="Strength archetype preview" width="420" /> |

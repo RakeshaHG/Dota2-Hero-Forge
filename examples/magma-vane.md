@@ -1,5 +1,7 @@
 # Magma Vane — The Molten Bulwark
 
+<img src="./magma-vane.png" alt="Magma Vane — The Molten Bulwark" width="220" />
+
 **Primary Attribute:** Strength | **Attack Type:** Melee | **Faction:** Dire | **Complexity:** ◆◆◇ (2/3)
 **Roles:** Initiator · Durable · Disabler
 

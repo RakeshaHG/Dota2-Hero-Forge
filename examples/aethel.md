@@ -1,5 +1,7 @@
 # Aethel — The Star-Bound Duelist
 
+<img src="./aethel.png" alt="Aethel — The Star-Bound Duelist" width="220" />
+
 **Primary Attribute:** Universal | **Attack Type:** Melee | **Faction:** Radiant | **Complexity:** ◆◆◆ (3/3)
 **Roles:** Carry · Nuker · Escape · Initiator
 

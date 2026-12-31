@@ -1,5 +1,7 @@
 # Prismata — The Refractionist
 
+<img src="./prismata.png" alt="Prismata — The Refractionist" width="220" />
+
 **Primary Attribute:** Intelligence | **Attack Type:** Ranged | **Faction:** Radiant | **Complexity:** ◆◆◆ (3/3)
 **Roles:** Support · Disabler · Nuker · Escape
 
